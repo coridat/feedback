@@ -20,6 +20,21 @@ body:
         - Other
     validations:
       required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform (TableDat only)
+      description: Leave empty for other products.
+      options:
+        - windows
+        - linux
+        - ios
+        - ipad
+        - android
+        - mac-arm
+        - mac-intel
+        - web
+        - hosting
   - type: textarea
     id: goal
     attributes:
